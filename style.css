@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+    color: red;
+}
+.conteiner{
+    text-align: center;
+}
+
+p{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background-color: aqua;
+    text-indent: 4em;
+
+
+    
+}
